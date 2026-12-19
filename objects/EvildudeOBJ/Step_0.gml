@@ -38,12 +38,24 @@ if !place_meeting(x,y+1,floorOBJ)
 }
 else if place_meeting(x,y+1,floorOBJ)
 {
-	if dir = 0 && position_empty(x-16, y+4) && hasjumped == false
+	
+		draw_circle(x-2, y-2, 2, false)
+	if dir = 0 && !place_meeting(x-16, y+33, floorOBJ ) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else if dir = 1 && position_empty(x+16, y+4) && hasjumped == false
+	else if dir = 1 && !place_meeting(x+16, y+33, floorOBJ) && hasjumped == false
+	{
+		yspd += -jumpheight
+		hasjumped = true
+	}
+	else if dir = 0 && place_meeting(x-16, y, floorOBJ ) && hasjumped == false
+	{
+		yspd += -jumpheight
+		hasjumped = true
+	}
+	else if dir = 1 && place_meeting(x+16, y, floorOBJ) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
