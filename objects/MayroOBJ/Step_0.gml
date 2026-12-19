@@ -4,6 +4,11 @@ jump_key = keyboard_check(vk_space)
 
 x = x+xspd
 
+if coyote_time > 0
+{
+	coyote_time -= delta_time/1000000
+}
+
 if left_key
 {
 	xspd -= spdadd
@@ -12,14 +17,23 @@ else if right_key
 {
 	xspd += spdadd
 }
-else if xspd != 0 && xspd > 0
+
+else if  xspd > 0
 {
 	xspd -= spdrem
+	if  xspd <  0
+	{
+		xspd = 0
+	}
 }
 
-else if xspd != 0 && xspd < 0
+else if  xspd < 0
 {
 	xspd += spdrem
+	if  xspd >  0
+	{
+		xspd = 0
+	}
 }
 
 if xspd > maxspd
@@ -35,19 +49,28 @@ y = y+yspd
 
 if !place_meeting(x,y+1,floorOBJ)
 {
-	yspd += grv
+	yspd += grv 
 }
-else if place_meeting(x,y+1,floorOBJ)
-{
+if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
+{	
+	
 	if jump_key && hasjumped == false
 	{
+		coyote_time = 0
+		yspd = 0
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else
+	else if place_meeting(x,y+1,floorOBJ)
 	{
 		hasjumped = false
 		yspd = 0
+		coyote_time = max_coyote_time
+	}
+	else if coyote_time > 0
+	{ 
+		hasjumped = false
+		yspd += grv
 	}
 }
 
