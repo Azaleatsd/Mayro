@@ -1,0 +1,19 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"DOREOBJ","order":6,"path":"objects/DOREOBJ/DOREOBJ.yy",},
+    {"name":"EvildudeOBJ","order":9,"path":"objects/EvildudeOBJ/EvildudeOBJ.yy",},
+    {"name":"floorbgOBJ","order":14,"path":"objects/floorbgOBJ/floorbgOBJ.yy",},
+    {"name":"floorOBJ","order":4,"path":"objects/floorOBJ/floorOBJ.yy",},
+    {"name":"MayroOBJ","order":2,"path":"objects/MayroOBJ/MayroOBJ.yy",},
+    {"name":"thethingthatdrawsthetext","order":12,"path":"objects/thethingthatdrawsthetext/thethingthatdrawsthetext.yy",},
+    {"name":"Room2","order":7,"path":"rooms/Room2/Room2.yy",},
+    {"name":"Room3","order":10,"path":"rooms/Room3/Room3.yy",},
+    {"name":"Room4","order":13,"path":"rooms/Room4/Room4.yy",},
+    {"name":"DORE","order":5,"path":"sprites/DORE/DORE.yy",},
+    {"name":"Evildude","order":8,"path":"sprites/Evildude/Evildude.yy",},
+    {"name":"GRASS","order":3,"path":"sprites/GRASS/GRASS.yy",},
+    {"name":"GRASSBG","order":15,"path":"sprites/GRASSBG/GRASSBG.yy",},
+    {"name":"MayroPH","order":1,"path":"sprites/MayroPH/MayroPH.yy",},
+  ],
+}
