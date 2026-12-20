@@ -4,8 +4,6 @@ jump_key = keyboard_check(vk_space)
 
 x = x+xspd
 
-
-
 if coyote_time > 0
 {
 	coyote_time -= delta_time/1000000
@@ -103,18 +101,30 @@ if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
 	
 }
 
-show_debug_message(yspd)
+//show_debug_message(yspd)
 //my half assed attempt at falling on a guy
 //mmm asss yummyyy :drooling_face:
-var lander = instance_place(x, y+1, EvildudeOBJ)
+var lander = instance_place(x, y+1, [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ])
+//fuck this fucking shit i fucking hate everything i wanna die kill me shoot a bullet through my fucking head
 if lander != noone
 	if prev_y < y
 		{
-			instance_destroy(lander)
-			coyote_time = 0
-			yspd = 0
-			yspd += -jumpheight
-			hasjumped = true
+			if jump_key
+				{
+					instance_destroy(lander)
+					coyote_time = 0
+					yspd = 0
+					yspd += -(jumpheight * 1.3)
+					hasjumped = true
+				}
+			else
+				{
+					instance_destroy(lander)
+					coyote_time = 0
+					yspd = 0
+					yspd += -(jumpheight * 1.1)
+					hasjumped = true
+				}
 		}
 	else room_restart()
 
@@ -139,5 +149,7 @@ if place_meeting(x, y, DOREOBJ)
 {
 	room_goto_next()
 }
+
+if place_meeting(x, y, spikeOBJ) room_restart()
 
 if keyboard_check(ord("R")) room_restart()

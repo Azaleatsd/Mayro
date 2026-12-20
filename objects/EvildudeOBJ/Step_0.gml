@@ -40,7 +40,7 @@ else if place_meeting(x,y+1,floorOBJ)
 {
 	
 		draw_circle(x-2, y-2, 2, false)
-	if dir = 0 && !place_meeting(x-16, y+33, floorOBJ ) && hasjumped == false
+	if dir = 0 && !place_meeting(x-16, y+33, floorOBJ) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
@@ -50,12 +50,12 @@ else if place_meeting(x,y+1,floorOBJ)
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else if dir = 0 && place_meeting(x-16, y, floorOBJ ) && hasjumped == false
+	else if dir = 0 && (place_meeting(x-16, y, floorOBJ) or place_meeting(x-16, y, spikeOBJ)) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else if dir = 1 && place_meeting(x+16, y, floorOBJ) && hasjumped == false
+	else if dir = 1 && (place_meeting(x+16, y, floorOBJ) or place_meeting(x+16, y, spikeOBJ)) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
@@ -66,6 +66,8 @@ else if place_meeting(x,y+1,floorOBJ)
 		yspd = 0
 	}
 }
+
+ if place_meeting(x, y, spikeOBJ) instance_destroy()
 
 if place_meeting(x+xspd,y,floorOBJ)
 {

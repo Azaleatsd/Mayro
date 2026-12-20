@@ -9,8 +9,8 @@
   "name":"MayroOBJ",
   "overriddenProperties":[],
   "parent":{
-    "name":"Mayro",
-    "path":"Mayro.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

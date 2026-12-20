@@ -4,9 +4,9 @@ yspd = 0
 spdadd = 0.6
 spdrem = spdadd * 1.25
 maxspd = 9
-jumpheight = 15
+jumpheight = 13
 hasjumped = false
-maxjumpduration = 0.5
+maxjumpduration = 0.6
 jumpduration = maxjumpduration
 isjumping = false
 
