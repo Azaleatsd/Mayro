@@ -40,38 +40,22 @@ else if place_meeting(x,y+1,floorOBJ)
 {
 	
 		draw_circle(x-2, y-2, 2, false)
-<<<<<<< Updated upstream
 	if dir = 0 && !place_meeting(x-16, y+33, floorOBJ ) && hasjumped == false
-=======
-	if dir = 0 && !place_meeting(x-20, y+33, floorOBJ ) && hasjumped == false
->>>>>>> Stashed changes
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-<<<<<<< Updated upstream
 	else if dir = 1 && !place_meeting(x+16, y+33, floorOBJ) && hasjumped == false
-=======
-	else if dir = 1 && !place_meeting(x+20, y+33, floorOBJ) && hasjumped == false
->>>>>>> Stashed changes
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-<<<<<<< Updated upstream
 	else if dir = 0 && place_meeting(x-16, y, floorOBJ ) && hasjumped == false
-=======
-	else if dir = 0 && place_meeting(x-20, y, floorOBJ ) && hasjumped == false
->>>>>>> Stashed changes
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-<<<<<<< Updated upstream
 	else if dir = 1 && place_meeting(x+16, y, floorOBJ) && hasjumped == false
-=======
-	else if dir = 1 && place_meeting(x+20, y, floorOBJ) && hasjumped == false
->>>>>>> Stashed changes
 	{
 		yspd += -jumpheight
 		hasjumped = true
