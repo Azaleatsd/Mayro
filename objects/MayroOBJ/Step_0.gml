@@ -88,3 +88,18 @@ if place_meeting(x, y, DOREOBJ)
 {
 	room_goto_next()
 }
+
+//my half assed attempt at falling on a guy
+var lander = instance_place(x, y+1, EvildudeOBJ)
+if lander != noone
+	if yspd > 0
+		{
+			instance_destroy(lander)
+			coyote_time = 0
+			yspd = 0
+			yspd += -jumpheight
+			hasjumped = true
+		}
+	else room_restart()
+
+if keyboard_check(ord("R")) room_restart()
