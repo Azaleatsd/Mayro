@@ -1,9 +1,5 @@
 x = x+xspd
 
-
-if MayroOBJ.x < x dir = 0
-else if MayroOBJ.x > x dir = 1
-
 if dir = 0
 {
 	xspd -= spdadd
