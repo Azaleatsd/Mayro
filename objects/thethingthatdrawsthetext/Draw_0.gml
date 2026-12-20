@@ -10,4 +10,4 @@ else if room == Room006 draw_text_transformed(32, 608, "6. Danger all around", 2
 else if room == Room007 draw_text_transformed(32, 608, "7. When squares fly", 2, 2, 0)
 else if room == Room008 draw_text_transformed(32, 1152, "8. Keep your chin up", 2, 2, 0)
 else if room == Room009 draw_text_transformed(32, 608, "9. Stepping stools", 2, 2, 0)
-else if room == Room010 draw_text_transformed(32, 608, "10. Minor climax level", 2, 2, 0)
+else if room == Room010 draw_text_transformed(32, 608, "10. The big one", 2, 2, 0)

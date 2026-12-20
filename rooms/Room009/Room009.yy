@@ -24,6 +24,7 @@
     {"name":"inst_31740AFA","path":"rooms/Room009/Room009.yy",},
     {"name":"inst_306F05D8","path":"rooms/Room009/Room009.yy",},
     {"name":"inst_5114E254","path":"rooms/Room009/Room009.yy",},
+    {"name":"inst_73AE922B","path":"rooms/Room009/Room009.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -44,6 +45,7 @@
         {"$GMRInstance":"v4","%Name":"inst_31740AFA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_31740AFA","objectId":{"name":"FlyingdudeOBJ","path":"objects/FlyingdudeOBJ/FlyingdudeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3712.0,"y":544.0,},
         {"$GMRInstance":"v4","%Name":"inst_306F05D8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_306F05D8","objectId":{"name":"FlyingdudeOBJ","path":"objects/FlyingdudeOBJ/FlyingdudeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":4000.0,"y":192.0,},
         {"$GMRInstance":"v4","%Name":"inst_5114E254","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5114E254","objectId":{"name":"FlyingdudeOBJ","path":"objects/FlyingdudeOBJ/FlyingdudeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":4352.0,"y":480.0,},
+        {"$GMRInstance":"v4","%Name":"inst_73AE922B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_73AE922B","objectId":{"name":"spikeOBJ","path":"objects/spikeOBJ/spikeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":92.0,"scaleY":1.0,"x":-352.0,"y":768.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"BG","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_646A6A03_2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_646A6A03_2","objectId":{"name":"floorbgOBJ","path":"objects/floorbgOBJ/floorbgOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":50.0,"scaleY":5.0,"x":0.0,"y":128.0,},
