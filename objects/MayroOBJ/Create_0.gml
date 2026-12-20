@@ -12,3 +12,5 @@ isjumping = false
 
 max_coyote_time = 0.1 //time where after falling you  can still jump, makes platforming smoother
 coyote_time = 0
+
+prev_y = 1

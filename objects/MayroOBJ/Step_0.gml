@@ -4,7 +4,7 @@ jump_key = keyboard_check(vk_space)
 
 x = x+xspd
 
-show_debug_message(jumpduration)
+
 
 if coyote_time > 0
 {
@@ -52,17 +52,22 @@ else if xspd < -maxspd
 	xspd = -maxspd
 }
 
-y = y+yspd
-
+prev_y = y
+y += yspd
 
 if !place_meeting(x,y-1,floorOBJ)
 {
 	yspd += grv 
 }
 
-if !jump_key
+if !jump_key && frac(y) != 0 && yspd != 0
 {
 	yspd += grv 
+}
+
+else if frac(y) = 0 && place_meeting(x,y+0.1,floorOBJ) 
+{
+	yspd = 0
 }
 
 if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
@@ -75,11 +80,10 @@ if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
 				coyote_time = 0
 				yspd = 0
 				yspd += -jumpheight
-				show_debug_message("AAAAAAA")
 		}
 	}
 	
-	else if coyote_time > 0
+	else if coyote_time > 0 &&  place_meeting(x,y+1,floorOBJ)
 	{ 
 		hasjumped = false
 		yspd += grv
@@ -93,18 +97,18 @@ if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
 	 if place_meeting(x,y+1,floorOBJ)
 	{
 		hasjumped = false
-		yspd += grv
 		jumpduration = maxjumpduration
 		coyote_time = max_coyote_time
 	}
 	
 }
 
+show_debug_message(yspd)
 //my half assed attempt at falling on a guy
 //mmm asss yummyyy :drooling_face:
 var lander = instance_place(x, y+1, EvildudeOBJ)
 if lander != noone
-	if yspd > 0
+	if prev_y < y
 		{
 			instance_destroy(lander)
 			coyote_time = 0
