@@ -9,6 +9,8 @@ hasjumped = false
 jumpduration = 0
 dir = 0
 
+//floattype 0 is horizontal, 1 is vertical
+floattype = 1
 floattimer = 0
 floatheight = 64 //how high it goes
 floatspeed = 0.04 //how fast it floats

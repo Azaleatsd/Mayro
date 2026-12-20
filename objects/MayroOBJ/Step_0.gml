@@ -2,7 +2,7 @@ left_key = keyboard_check(ord("A"))
 right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
-x = x+xspd
+x += xspd
 
 if coyote_time > 0
 {
@@ -106,6 +106,7 @@ if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
 //mmm asss yummyyy :drooling_face:
 var lander = instance_place(x, y+1, [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ])
 //fuck this fucking shit i fucking hate everything i wanna die kill me shoot a bullet through my fucking head
+// its okay bb *licks ur pussy*
 if lander != noone
 	if prev_y < y
 		{
@@ -130,18 +131,48 @@ if lander != noone
 
 if place_meeting(x+xspd,y,floorOBJ)
 {
-	xspd = 0
+	if xspd < 0 //heading left
+	{
+		var placex = instance_place(x+xspd,y,floorOBJ)
+		if placex != noone
+		{
+			x = placex.bbox_right + (x - bbox_left)
+			xspd = 0
+		}
+	}
+	
+	if xspd > 0 //heading right
+	{
+		var placex = instance_place(x+xspd,y,floorOBJ)
+		if placex != noone
+		{
+			x = placex.bbox_left + (x - bbox_right)
+			xspd = 0
+		}
+	}
 }
 
 if place_meeting(x,y+yspd,floorOBJ)
 {
-	yspd = 0
-}
-
-if place_meeting(x+xspd,y+yspd,floorOBJ)
-{
-	yspd = 0
-	xspd = 0
+	if yspd < 0 //heading up
+	{
+		var placey = instance_place(x,y+yspd,floorOBJ)
+		if placey != noone
+		{
+			y = placey.bbox_bottom + (y - bbox_top) + 1
+			yspd = 0
+		}
+	}
+	
+	if yspd > 0 //heading down
+	{
+		var placey = instance_place(x,y+yspd,floorOBJ)
+		if placey != noone
+		{
+			y = placey.bbox_top + (y - bbox_bottom)
+			yspd = 0
+		}
+	}
 }
 
 
