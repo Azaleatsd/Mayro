@@ -53,8 +53,8 @@
   ],
   "name":"Room3",
   "parent":{
-    "name":"Mayro",
-    "path":"Mayro.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

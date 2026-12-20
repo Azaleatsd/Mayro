@@ -6,7 +6,6 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_41D84CFA","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_53BA3012","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_26C22AE3","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_57109210","path":"rooms/Room1/Room1.yy",},
@@ -18,10 +17,12 @@
     {"name":"inst_55C41AC8","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_1A8A2948","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_2E1E0D","path":"rooms/Room1/Room1.yy",},
-    {"name":"inst_149DBE77","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_702FD4C9","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_4B55A31","path":"rooms/Room1/Room1.yy",},
     {"name":"inst_354F6FB4","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_701A74","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_149DBE77","path":"rooms/Room1/Room1.yy",},
+    {"name":"inst_41D84CFA","path":"rooms/Room1/Room1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -39,6 +40,7 @@
         {"$GMRInstance":"v4","%Name":"inst_1A8A2948","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1A8A2948","objectId":{"name":"floorOBJ","path":"objects/floorOBJ/floorOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":4.0,"scaleY":2.0,"x":1056.0,"y":192.0,},
         {"$GMRInstance":"v4","%Name":"inst_2E1E0D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2E1E0D","objectId":{"name":"DOREOBJ","path":"objects/DOREOBJ/DOREOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":1312.0,"y":64.0,},
         {"$GMRInstance":"v4","%Name":"inst_149DBE77","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_149DBE77","objectId":{"name":"thethingthatdrawsthetext","path":"objects/thethingthatdrawsthetext/thethingthatdrawsthetext.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":32.0,},
+        {"$GMRInstance":"v4","%Name":"inst_701A74","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_701A74","objectId":{"name":"spikeOBJ","path":"objects/spikeOBJ/spikeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":69.0,"scaleY":1.0,"x":-416.0,"y":704.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"BG","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_702FD4C9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_702FD4C9","objectId":{"name":"floorbgOBJ","path":"objects/floorbgOBJ/floorbgOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":3.0,"x":800.0,"y":320.0,},
@@ -49,8 +51,8 @@
   ],
   "name":"Room1",
   "parent":{
-    "name":"Mayro",
-    "path":"Mayro.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

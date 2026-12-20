@@ -1,0 +1,55 @@
+x = x+xspd
+
+
+if MayroOBJ.x < x dir = 0
+else if MayroOBJ.x > x dir = 1
+
+if dir = 0
+{
+	xspd -= spdadd
+}
+else if dir = 1
+{
+	xspd += spdadd
+}
+else if xspd != 0 && xspd > 0
+{
+	xspd -= spdrem
+}
+
+else if xspd != 0 && xspd < 0
+{
+	xspd += spdrem
+}
+
+if xspd > maxspd
+{
+	xspd = maxspd
+}
+else if xspd < -maxspd
+{
+	xspd = -maxspd
+}
+
+y = y+yspd
+
+if !place_meeting(x,y+1,floorOBJ)
+{
+	yspd += grv
+}
+else if place_meeting(x,y+1,floorOBJ)
+{
+	yspd = 0
+}
+
+ if place_meeting(x, y, spikeOBJ) instance_destroy()
+
+if place_meeting(x+xspd,y,floorOBJ)
+{
+	xspd = 0;
+}
+
+if place_meeting(x,y+yspd,floorOBJ)
+{
+	yspd = 0;
+}
