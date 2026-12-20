@@ -1,9 +1,12 @@
 {
   "$GMObject":"",
-  "%Name":"floorOBJ",
-  "eventList":[],
+  "%Name":"InvincidudeOBJ",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"floorOBJ",
+  "name":"InvincidudeOBJ",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -28,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"GRASS",
-    "path":"sprites/GRASS/GRASS.yy",
+    "name":"Invincidude",
+    "path":"sprites/Invincidude/Invincidude.yy",
   },
   "spriteMaskId":null,
   "visible":true,

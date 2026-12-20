@@ -32,30 +32,30 @@ else if xspd < -maxspd
 
 y = y+yspd
 
-if !place_meeting(x,y+1,floorOBJ)
+if !place_meeting(x,y+1,[grassfloorOBJ, yellowfloorOBJ])
 {
 	yspd += grv
 }
-else if place_meeting(x,y+1,floorOBJ)
+else if place_meeting(x,y+1,[grassfloorOBJ, yellowfloorOBJ])
 {
 	
 		draw_circle(x-2, y-2, 2, false)
-	if dir = 0 && !place_meeting(x-16, y+33, floorOBJ) && hasjumped == false
+	if dir = 0 && !place_meeting(x-16, y+33, [grassfloorOBJ, yellowfloorOBJ]) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else if dir = 1 && !place_meeting(x+16, y+33, floorOBJ) && hasjumped == false
+	else if dir = 1 && !place_meeting(x+16, y+33, [grassfloorOBJ, yellowfloorOBJ]) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else if dir = 0 && (place_meeting(x-16, y, floorOBJ) or place_meeting(x-16, y, spikeOBJ)) && hasjumped == false
+	else if dir = 0 && (place_meeting(x-16, y, [grassfloorOBJ, yellowfloorOBJ]) or place_meeting(x-16, y, spikeOBJ)) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
 	}
-	else if dir = 1 && (place_meeting(x+16, y, floorOBJ) or place_meeting(x+16, y, spikeOBJ)) && hasjumped == false
+	else if dir = 1 && (place_meeting(x+16, y, [grassfloorOBJ, yellowfloorOBJ]) or place_meeting(x+16, y, spikeOBJ)) && hasjumped == false
 	{
 		yspd += -jumpheight
 		hasjumped = true
@@ -69,12 +69,12 @@ else if place_meeting(x,y+1,floorOBJ)
 
  if place_meeting(x, y, spikeOBJ) instance_destroy()
 
-if place_meeting(x+xspd,y,floorOBJ)
+if place_meeting(x+xspd,y,[grassfloorOBJ, yellowfloorOBJ])
 {
 	xspd = 0;
 }
 
-if place_meeting(x,y+yspd,floorOBJ)
+if place_meeting(x,y+yspd,[grassfloorOBJ, yellowfloorOBJ])
 {
 	yspd = 0;
 }

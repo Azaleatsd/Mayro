@@ -53,7 +53,7 @@ else if xspd < -maxspd
 prev_y = y
 y += yspd
 
-if !place_meeting(x,y-1,floorOBJ)
+if !place_meeting(x,y-1,[grassfloorOBJ, yellowfloorOBJ])
 {
 	yspd += grv 
 }
@@ -63,12 +63,12 @@ if !jump_key && frac(y) != 0 && yspd != 0
 	yspd += grv 
 }
 
-else if frac(y) = 0 && place_meeting(x,y+0.1,floorOBJ) 
+else if frac(y) = 0 && place_meeting(x,y+0.1,[grassfloorOBJ, yellowfloorOBJ]) 
 {
 	yspd = 0
 }
 
-if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
+if place_meeting(x,y+1,[grassfloorOBJ, yellowfloorOBJ]) or coyote_time > 0
 {	
 	
 	if jump_key
@@ -81,7 +81,7 @@ if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
 		}
 	}
 	
-	else if coyote_time > 0 &&  place_meeting(x,y+1,floorOBJ)
+	else if coyote_time > 0 &&  place_meeting(x,y+1,[grassfloorOBJ, yellowfloorOBJ])
 	{ 
 		hasjumped = false
 		yspd += grv
@@ -92,7 +92,7 @@ if place_meeting(x,y+1,floorOBJ) or coyote_time > 0
 		jumpduration = maxjumpduration
 	}
 	
-	 if place_meeting(x,y+1,floorOBJ)
+	 if place_meeting(x,y+1,[grassfloorOBJ, yellowfloorOBJ])
 	{
 		hasjumped = false
 		jumpduration = maxjumpduration
@@ -129,11 +129,33 @@ if lander != noone
 		}
 	else room_restart()
 
-if place_meeting(x+xspd,y,floorOBJ)
+var invinciland = instance_place(x, y+1, InvincidudeOBJ)
+//yes we need a seperate variable for invincidude, hes a very special boy
+if invinciland != noone
+	if prev_y < y
+		{
+			if jump_key
+				{
+					coyote_time = 0
+					yspd = 0
+					yspd += -(jumpheight * 1.3)
+					hasjumped = true
+				}
+			else
+				{
+					coyote_time = 0
+					yspd = 0
+					yspd += -(jumpheight * 1.1)
+					hasjumped = true
+				}
+		}
+	else room_restart()
+
+if place_meeting(x+xspd,y,[grassfloorOBJ, yellowfloorOBJ])
 {
 	if xspd < 0 //heading left
 	{
-		var placex = instance_place(x+xspd,y,floorOBJ)
+		var placex = instance_place(x+xspd,y,[grassfloorOBJ, yellowfloorOBJ])
 		if placex != noone
 		{
 			x = placex.bbox_right + (x - bbox_left)
@@ -143,7 +165,7 @@ if place_meeting(x+xspd,y,floorOBJ)
 	
 	if xspd > 0 //heading right
 	{
-		var placex = instance_place(x+xspd,y,floorOBJ)
+		var placex = instance_place(x+xspd,y,[grassfloorOBJ, yellowfloorOBJ])
 		if placex != noone
 		{
 			x = placex.bbox_left + (x - bbox_right)
@@ -152,11 +174,11 @@ if place_meeting(x+xspd,y,floorOBJ)
 	}
 }
 
-if place_meeting(x,y+yspd,floorOBJ)
+if place_meeting(x,y+yspd,[grassfloorOBJ, yellowfloorOBJ])
 {
 	if yspd < 0 //heading up
 	{
-		var placey = instance_place(x,y+yspd,floorOBJ)
+		var placey = instance_place(x,y+yspd,[grassfloorOBJ, yellowfloorOBJ])
 		if placey != noone
 		{
 			y = placey.bbox_bottom + (y - bbox_top) + 1
@@ -166,7 +188,7 @@ if place_meeting(x,y+yspd,floorOBJ)
 	
 	if yspd > 0 //heading down
 	{
-		var placey = instance_place(x,y+yspd,floorOBJ)
+		var placey = instance_place(x,y+yspd,[grassfloorOBJ, yellowfloorOBJ])
 		if placey != noone
 		{
 			y = placey.bbox_top + (y - bbox_bottom)
