@@ -1,8 +1,8 @@
 grv = 0.8
 xspd = 0
 yspd = 0
-spdadd = 0.5
-spdrem = spdadd * 1.25
+spdadd = 1.0
+spdrem = spdadd * 1.3
 maxspd = 5.5
 jumpheight = 14
 hasjumped = false

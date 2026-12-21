@@ -30,6 +30,7 @@
     {"name":"inst_45F9C449","path":"rooms/Room002/Room002.yy",},
     {"name":"inst_5FCB73B3","path":"rooms/Room002/Room002.yy",},
     {"name":"inst_50F18637","path":"rooms/Room002/Room002.yy",},
+    {"name":"inst_5733BA47","path":"rooms/Room002/Room002.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -54,8 +55,9 @@
         {"$GMRInstance":"v4","%Name":"inst_31587DD","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_31587DD","objectId":{"name":"grassfloorOBJ","path":"objects/grassfloorOBJ/grassfloorOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":928.0,"y":416.0,},
         {"$GMRInstance":"v4","%Name":"inst_64AEA940","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_64AEA940","objectId":{"name":"grassfloorOBJ","path":"objects/grassfloorOBJ/grassfloorOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1344.0,"y":288.0,},
         {"$GMRInstance":"v4","%Name":"inst_30570DF4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_30570DF4","objectId":{"name":"DOREOBJ","path":"objects/DOREOBJ/DOREOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":576.0,"y":544.0,},
-        {"$GMRInstance":"v4","%Name":"inst_4385E55E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4385E55E","objectId":{"name":"thethingthatdrawsthetext","path":"objects/thethingthatdrawsthetext/thethingthatdrawsthetext.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4385E55E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4385E55E","objectId":{"name":"textandvariablething","path":"objects/textandvariablething/textandvariablething.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_50F18637","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_50F18637","objectId":{"name":"EvildudeOBJ","path":"objects/EvildudeOBJ/EvildudeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1280.0,"y":288.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5733BA47","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5733BA47","objectId":{"name":"spikeOBJ","path":"objects/spikeOBJ/spikeOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":18.0,"scaleY":3.0,"x":832.0,"y":704.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"BG","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_45F9C449","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_45F9C449","objectId":{"name":"grassfloorbgOBJ","path":"objects/grassfloorbgOBJ/grassfloorbgOBJ.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":16.0,"scaleY":16.0,"x":864.0,"y":192.0,},
@@ -65,8 +67,8 @@
   ],
   "name":"Room002",
   "parent":{
-    "name":"Rooms",
-    "path":"folders/Rooms.yy",
+    "name":"Area 1(1-10)",
+    "path":"folders/Rooms/Area 1(1-10).yy",
   },
   "parentRoom":null,
   "physicsSettings":{
