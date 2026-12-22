@@ -2,6 +2,19 @@ left_key = keyboard_check(ord("A"))
 right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
+
+//DEBUG CODE
+if keyboard_check_pressed(vk_left)
+{
+	room_goto_previous()
+}
+
+if keyboard_check_pressed(vk_right)
+{
+	room_goto_next()
+}
+
+
 x += xspd
 
 if coyote_time > 0
