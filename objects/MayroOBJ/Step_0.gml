@@ -3,6 +3,7 @@ right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
 ground = [grassfloorOBJ, yellowfloorOBJ]
+enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ]
 
 //DEBUG CODE
 if keyboard_check_pressed(vk_left)
@@ -14,7 +15,6 @@ if keyboard_check_pressed(vk_right)
 {
 	room_goto_next()
 }
-
 
 x += xspd
 
@@ -64,11 +64,13 @@ else if xspd < -maxspd
 	xspd = -maxspd
 }
 
+prev_y = y
 y += yspd
 
 if !place_meeting(x,y-1,ground)
 {
 	yspd += grv 
+	isgrounded = false
 }
 
 if !jump_key && frac(y) != 0 && yspd != 0
@@ -83,6 +85,7 @@ else if frac(y) = 0 && place_meeting(x,y+0.1,ground)
 
 if place_meeting(x,y+1,ground) or coyote_time > 0
 {	
+	isgrounded = true
 	
 	if jump_key
 	{
@@ -117,11 +120,11 @@ if place_meeting(x,y+1,ground) or coyote_time > 0
 //show_debug_message(yspd)
 //my half assed attempt at falling on a guy
 //mmm asss yummyyy :drooling_face:
-var lander = instance_place(x, y+1, [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ])
+var lander = instance_place(x, y+1, enemy)
 //fuck this fucking shit i fucking hate everything i wanna die kill me shoot a bullet through my fucking head
 // its okay bb *licks ur pussy*
 if lander != noone
-	if yspd > 0
+	if prev_y < y
 		{
 			if jump_key
 				{
