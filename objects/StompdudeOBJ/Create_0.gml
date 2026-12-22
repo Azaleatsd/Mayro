@@ -11,8 +11,8 @@ jumpduration = 0
 activaterange = 5 * 32
 stomprange = 5 * 32
 
-stomppowerx = 30
-stomppowery = 15
+stomppowerx = 25
+stomppowery = 10
 stompimpusletimemax = 0.2
 stompimpusletime = 0
 
@@ -20,3 +20,4 @@ mayroleft = false
 mayroright = false
 
 isinair = false
+stoppedinair = false

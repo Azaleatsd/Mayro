@@ -21,9 +21,9 @@ if stompimpusletime > 0
 	}
 	
 	MayroOBJ.xspd = 0
-	MayroOBJ .yspd = 0
+	MayroOBJ.yspd = 0
 	
-	if mayroleft 
+	if mayroleft
 	{
 		MayroOBJ.xspd -= stomppowerx
 		MayroOBJ.yspd -= stomppowery

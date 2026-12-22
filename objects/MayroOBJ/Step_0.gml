@@ -3,7 +3,7 @@ right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
 ground = [grassfloorOBJ, yellowfloorOBJ]
-enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ]
+enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ, StompdudeOBJ2]
 
 //DEBUG CODE
 if keyboard_check_pressed(vk_left)
