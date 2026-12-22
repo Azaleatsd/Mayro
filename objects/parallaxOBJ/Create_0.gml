@@ -1,4 +1,4 @@
-parallax = 0.1
+parallax = 0.4
 
 base_x = self.x
 base_y = self.y
