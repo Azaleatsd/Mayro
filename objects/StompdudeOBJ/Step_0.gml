@@ -102,7 +102,7 @@ if checktangle != noone and stomped == true and stompcooldown == false
 	stomped = false
 	stompcooldown = true
 }
-
+else if checktangle == noone and stomped == true and stompcooldown == false stompcooldown = true
 if stompcooldown == true 
 {
 	stomped = false
