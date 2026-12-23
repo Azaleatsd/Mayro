@@ -5,6 +5,8 @@ jump_key = keyboard_check(vk_space)
 ground = [grassfloorOBJ, yellowfloorOBJ]
 enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ, StompdudeOBJ2]
 
+	show_debug_message("READ LINE 85 OF MAYRO STEP")
+
 //DEBUG CODE
 if keyboard_check_pressed(vk_left)
 {
@@ -76,6 +78,18 @@ if !place_meeting(x,y-1,ground)
 if !jump_key && frac(y) != 0 && yspd != 0
 {
 	yspd += grv 
+}
+
+if prev_y < y && !jump_key
+{
+	//hello!!! so an observation ive noticed is that when falling holding and not holding space makes you fall faster and slower respectively, i personally like this as it gives the player more control
+	//over mayro. however, its rather not obvious if youre a new player so i suggest when holding space a normal animation and when not holding space, a pencil dive type animation.
+	//this if statement detects if youre falling and not holding space which would be useful  for a pencil dive animation
+	//if you choose to add sprites and animations ofc
+	
+	//k bai love you!!
+	
+	//also if you found this from the output log the  debug message is at line 8
 }
 
 else if frac(y) = 0 && place_meeting(x,y+0.1,ground) 
@@ -217,28 +231,45 @@ if place_meeting(x+xspd,y+yspd,ground)  // corner clip code
 {
 	if yspd < 0 && xspd < 0 //heading upleft
 	{
-		var placey = instance_place(x,y+yspd,ground)
+		var placey = instance_place(x+xspd,y+yspd,ground)
 		if placey != noone
 		{
 			y = placey.bbox_bottom + (y - bbox_top) + 1
 			yspd = 0
-			x = placey.bbox_right + (x - bbox_left) + 1
 			
 		}
 	}
 	
 	if yspd < 0 && xspd > 0 //heading upright
 	{
-		var placey = instance_place(x,y+yspd,ground)
+		var placey = instance_place(x+xspd,y+yspd,ground)
 		if placey != noone
 		{
 			y = placey.bbox_bottom + (y - bbox_top) + 1
 			yspd = 0
-			x = placey.bbox_left + (x - bbox_right) + 1
+		}
+	}
+	
+	if yspd > 0 && xspd < 0 //heading downleft
+	{
+		var placey = instance_place(x+xspd,y+yspd,ground)
+		if placey != noone
+		{
+			y = placey.bbox_top - 32
+			yspd = 0
+		}
+	}
+	
+	if yspd > 0 && xspd > 0 //heading downright
+	{
+		var placey = instance_place(x+xspd,y+yspd,ground)
+		if placey != noone
+		{
+			y = placey.bbox_top - 32
+			yspd = 0
 		}
 	}
 }
-
 
 if place_meeting(x, y, DOREOBJ)
 {
