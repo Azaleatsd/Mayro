@@ -1,18 +1,19 @@
 ground = [grassfloorOBJ, yellowfloorOBJ]
 
 y += yspd
+prev_y = y
 
-if self.x > MayroOBJ. x
+if self.x > MayroOBJ.x
 {
 	dir = 0
 }
 
-if self.x < MayroOBJ. x
+if self.x < MayroOBJ.x
 {
 	dir = 1
 }
 
-if place_meeting(x,y+1,ground)
+if place_meeting(x,y-1,ground)
 {
 	isinair = false
 }
@@ -21,23 +22,53 @@ else
 	isinair = true
 }
 
-if isinair == true 
-{
-	yspd += grv 
-	hasjumped = false
-}
+var checktangle = collision_rectangle((x-(activerangex * 32)), (y-(activerangey * 32)), (x+(activerangex * 32)), (y+(activerangey * 32)), MayroOBJ, false, true)
 
+if isinair == true yspd += grv 
 else yspd = 0
 
-if stompimpusletime > 0
-{		
+if hasjumped == false && isinair == false && checktangle != noone
+{
+	yspd -= jumpheight
+	hasjumped = true
+	jumping = true
+}
+
+if jumping == true and prev_y < 0 and yspd >= 0 prepared = true //this checks if she's mid-direction-change
+
+if prepared == true
+{
+	yspd = 0
+	preparedtime += delta_time / 1000000
+}
+
+if preparedtime >= preparedmax and isinair == true and prepared == true
+{
+	prepared = false
+	preparedtime = 0
+	stomping = true
+}
+
+if stomping == true yspd += stompforce
+if stomping == true and isinair == false
+{
+	stomping = false
+	stomped = true
+}
+
+if checktangle != noone and stomped = true
+{	
 	MayroOBJ.coyote_time = 0
 	MayroOBJ.isjumping = true
 	MayroOBJ.isgrounded = false
 	MayroOBJ.hasjumped = true
-	MayroOBJ.xspd = 0
-	MayroOBJ.yspd = 0
-	
+	MayroOBJ.beingpushed = true
+	stompcooldown = true
+}
+
+if stompcooldown == true 
+{
+	stompcooldowntime += delta_time / 1000000
 	if dir = 0
 	{
 		MayroOBJ.xspd -= stomppowerx
@@ -50,36 +81,12 @@ if stompimpusletime > 0
 		MayroOBJ.yspd -= stomppowery
 	}
 	
-	stompimpusletime -= delta_time / 1000000
 }
 
-var checktangle = collision_rectangle((x-(activerangex * 32)), (y-(activerangey * 32)), (x+(activerangex * 32)), (y+(activerangey * 32)), MayroOBJ, false, true)
-if isinair = true && checktangle != noone and 
+if stompcooldowntime >= stompcooldownmax 
 {
-}
-
-if dir == 0 && checktangle != noone
-{
-	stompimpusletime += stompimpusletimemax
-	MayroOBJ.xspd = 0
-	MayroOBJ.yspd = 0
-}
-		
-if dir = 1 && checktangle != noone
-{
-	stompimpusletime += stompimpusletimemax
-	MayroOBJ.xspd = 0
-	MayroOBJ.yspd = 0
-}
-
-if stompimpusletime <= 0 stompimpusletime = 0
-
-
-if hasjumped == false && place_meeting(x,y+1,ground) && checktangle != noone
-{
-	yspd -= jumpheight
-	hasjumped = true
-	isinair = true
+	stompcooldowntime = 0
+	stompcooldown = false
 }
 
 if place_meeting(x, y, spikeOBJ) instance_destroy()
