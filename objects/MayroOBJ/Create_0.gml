@@ -10,6 +10,7 @@ maxjumpduration = 0.6
 jumpduration = maxjumpduration
 isjumping = false
 beingpushed = false
+pushtimer = 0
 
 max_coyote_time = 0.1 //time where after falling you  can still jump, makes platforming smoother
 coyote_time = 0

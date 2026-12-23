@@ -3,7 +3,9 @@ right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
 ground = [grassfloorOBJ, yellowfloorOBJ]
-enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ]
+enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ]
+hashp = [StompdudeOBJ]
+stompable = [InvincidudeOBJ]
 
 //DEBUG CODE
 if keyboard_check_pressed(vk_left)
@@ -28,41 +30,49 @@ if jumpduration > 0
 	jumpduration -= delta_time/1000000	
 }
 
-if left_key
+if left_key 
 {
-	xspd -= spdadd
-}
+    if xspd > -maxspd
+	{
+        xspd = max(xspd - spdadd, -maxspd)
+    }
+} 
 else if right_key
 {
-	xspd += spdadd
+    if xspd < maxspd
+	{
+        xspd = min(xspd + spdadd, maxspd)
+    }
+} 
+else 
+{
+    if xspd > 0 
+	{
+        xspd = max(xspd - spdrem, 0)
+    } 
+	else if xspd < 0
+	{
+        xspd = min(xspd + spdrem, 0)
+    }
 }
 
-else if  xspd > 0
+if beingpushed == true 
 {
-	xspd -= spdrem
-	if  xspd <  0
+	if xspd > maxspd
 	{
-		xspd = 0
+		xspd = max(xspd - spdrem, maxspd)
+	} 
+	else if xspd < -maxspd
+	{
+		xspd = min(xspd + spdrem, -maxspd)
+	}
+	
+	if abs(xspd) <= maxspd
+	{
+		beingpushed = false
 	}
 }
-
-else if  xspd < 0
-{
-	xspd += spdrem
-	if  xspd >  0
-	{
-		xspd = 0
-	}
-}
-
-if xspd > maxspd and beingpushed == false
-{
-	xspd = maxspd
-}
-else if xspd < -maxspd and beingpushed == false
-{
-	xspd = -maxspd
-}
+else xspd = clamp(xspd, -maxspd, maxspd)
 
 prev_y = y
 y += yspd
@@ -88,6 +98,7 @@ if prev_y < y && !jump_key
 	//k bai love you!!
 	
 	//also if you found this from the output log the  debug message is at line 8
+	//thank u cutie!! mmmmwa <3
 }
 
 else if frac(y) = 0 && place_meeting(x,y+0.1,ground) 
@@ -157,9 +168,9 @@ if lander != noone
 		}
 	else room_restart()
 
-var invinciland = instance_place(x, y+1, InvincidudeOBJ)
+var stomplander = instance_place(x, y+1, stompable)
 //yes we need a seperate variable for invincidude, hes a very special boy
-if invinciland != noone
+if stomplander != noone
 	if yspd > 0
 		{
 			if jump_key
@@ -179,6 +190,29 @@ if invinciland != noone
 		}
 	else room_restart()
 
+var hphaver = instance_place(x, y+1, hashp)
+//yes we need a seperate variable for invincidude, hes a very special boy
+if hphaver != noone
+	if yspd > 0
+		{
+			if jump_key
+				{
+					coyote_time = 0
+					yspd = 0
+					yspd += -(jumpheight * 1.3)
+					hasjumped = true
+					hphaver.hp -= 1
+				}
+			else
+				{
+					coyote_time = 0
+					yspd = 0
+					yspd += -(jumpheight * 1.1)
+					hasjumped = true
+					hphaver.hp -= 1
+				}
+		}
+	else room_restart()
 if place_meeting(x+xspd,y,ground)
 {
 	if xspd < 0 //heading left

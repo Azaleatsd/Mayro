@@ -1,4 +1,5 @@
 grv = 0.75
+xspd = 0
 yspd = 0
 spdadd = 0.5
 spdrem = spdadd * 1.25
@@ -20,14 +21,14 @@ preparedtime = 0
 preparedmax = 0.2
 stompforce = grv * 3 //how fast she'll stomp
 
-stomppowerx = 25
-stomppowery = 10
+stomppowerx = 40
+stomppowery = 15
 stompcooldowntime = 0
 stompcooldownmax = 0.5
 //affecting Mayro
-stompimpusletimemax = 0.2
-stompimpusletime = 0
+stompimpusletimemax = 0.1
 
 prev_y = 1
 
 dir = 0
+hp = 2
