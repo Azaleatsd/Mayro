@@ -8,16 +8,22 @@ hasjumped = false
 jumpduration = 0
 
 
-activaterange = 5 * 32
+activerangex = 5
+activerangey = 3
 stomprange = 5 * 32
+
+prepared = false //if she's stopped midair
+stompforce = grv * 3 //how fast she'll stomp
 
 stomppowerx = 25
 stomppowery = 10
+//affecting Mayro
 stompimpusletimemax = 0.2
 stompimpusletime = 0
 
-mayroleft = false
-mayroright = false
+
+
+dir = 0
 
 isinair = false
 stoppedinair = false

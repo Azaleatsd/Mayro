@@ -3,9 +3,7 @@ right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
 ground = [grassfloorOBJ, yellowfloorOBJ]
-enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ, StompdudeOBJ2]
-
-	show_debug_message("READ LINE 85 OF MAYRO STEP")
+enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ]
 
 //DEBUG CODE
 if keyboard_check_pressed(vk_left)
@@ -57,11 +55,11 @@ else if  xspd < 0
 	}
 }
 
-if xspd > maxspd
+if xspd > maxspd and beingpushed == false
 {
 	xspd = maxspd
 }
-else if xspd < -maxspd
+else if xspd < -maxspd and beingpushed == false
 {
 	xspd = -maxspd
 }

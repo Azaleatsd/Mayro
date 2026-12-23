@@ -2,34 +2,49 @@ ground = [grassfloorOBJ, yellowfloorOBJ]
 
 y += yspd
 
+if self.x > MayroOBJ. x
+{
+	dir = 0
+}
+
+if self.x < MayroOBJ. x
+{
+	dir = 1
+}
+
+if place_meeting(x,y+1,ground)
+{
+	isinair = false
+}
+else
+{
+	isinair = true
+}
+
+if isinair == true 
+{
+	yspd += grv 
+	hasjumped = false
+}
+
+else yspd = 0
+
 if stompimpusletime > 0
 {		
 	MayroOBJ.coyote_time = 0
 	MayroOBJ.isjumping = true
 	MayroOBJ.isgrounded = false
 	MayroOBJ.hasjumped = true
-	if self.x > MayroOBJ. x
-	{
-		mayroleft = true
-		mayroright = false
-	}
-	
-	if self.x < MayroOBJ. x
-	{
-		mayroright = true
-		mayroleft = false
-	}
-	
 	MayroOBJ.xspd = 0
 	MayroOBJ.yspd = 0
 	
-	if mayroleft
+	if dir = 0
 	{
 		MayroOBJ.xspd -= stomppowerx
 		MayroOBJ.yspd -= stomppowery
 	}
 	
-	if mayroright
+	if dir = 1
 	{
 		MayroOBJ.xspd += stomppowerx
 		MayroOBJ.yspd -= stomppowery
@@ -38,36 +53,29 @@ if stompimpusletime > 0
 	stompimpusletime -= delta_time / 1000000
 }
 
-if stompimpusletime <= 0
+var checktangle = collision_rectangle((x-(activerangex * 32)), (y-(activerangey * 32)), (x+(activerangex * 32)), (y+(activerangey * 32)), MayroOBJ, false, true)
+if isinair = true && checktangle != noone and 
 {
 }
 
-if isinair = true && place_meeting(x,y+1,ground)
+if dir == 0 && checktangle != noone
 {
-	if self.x > MayroOBJ. x && self.x - MayroOBJ.x < stomprange && MayroOBJ.isgrounded = true
-		{
-				stompimpusletime += stompimpusletimemax
-				MayroOBJ.xspd = 0
-				MayroOBJ .yspd = 0
-		}
+	stompimpusletime += stompimpusletimemax
+	MayroOBJ.xspd = 0
+	MayroOBJ.yspd = 0
+}
 		
-	if self.x < MayroOBJ. x && self.x - MayroOBJ.x > -stomprange && MayroOBJ.isgrounded = true
-		{
-				stompimpusletime += stompimpusletimemax
-				MayroOBJ.xspd = 0
-				MayroOBJ .yspd = 0
-		}
-}
-
-if place_meeting(x,y+1,ground)
+if dir = 1 && checktangle != noone
 {
-		yspd += grv
-		hasjumped = false
-		yspd = 0
-		isinair = false
+	stompimpusletime += stompimpusletimemax
+	MayroOBJ.xspd = 0
+	MayroOBJ.yspd = 0
 }
 
-if hasjumped == false && place_meeting(x,y+1,ground)  && self.x - MayroOBJ.x < activaterange   && self.x - MayroOBJ.x > -activaterange 
+if stompimpusletime <= 0 stompimpusletime = 0
+
+
+if hasjumped == false && place_meeting(x,y+1,ground) && checktangle != noone
 {
 	yspd -= jumpheight
 	hasjumped = true
@@ -75,13 +83,3 @@ if hasjumped == false && place_meeting(x,y+1,ground)  && self.x - MayroOBJ.x < a
 }
 
 if place_meeting(x, y, spikeOBJ) instance_destroy()
-
-if place_meeting(x,y+yspd,ground)
-{
-	yspd = 0
-}
-
-if hasjumped = true
-{
-	yspd += grv	
-}
