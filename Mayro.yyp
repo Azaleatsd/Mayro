@@ -77,6 +77,7 @@
     {"id":{"name":"Smartdude_left","path":"sprites/Smartdude_left/Smartdude_left.yy",},},
     {"id":{"name":"Smartdude_right","path":"sprites/Smartdude_right/Smartdude_right.yy",},},
     {"id":{"name":"Smartdude_up","path":"sprites/Smartdude_up/Smartdude_up.yy",},},
+    {"id":{"name":"Smartdude","path":"sprites/Smartdude/Smartdude.yy",},},
     {"id":{"name":"spike","path":"sprites/spike/spike.yy",},},
     {"id":{"name":"Stompdude","path":"sprites/Stompdude/Stompdude.yy",},},
     {"id":{"name":"YELLOWBRICK","path":"sprites/YELLOWBRICK/YELLOWBRICK.yy",},},

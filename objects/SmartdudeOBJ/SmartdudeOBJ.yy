@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Evildude",
-    "path":"sprites/Evildude/Evildude.yy",
+    "name":"Smartdude",
+    "path":"sprites/Smartdude/Smartdude.yy",
   },
   "spriteMaskId":null,
   "visible":true,

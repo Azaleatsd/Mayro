@@ -55,6 +55,7 @@
     {"name":"Smartdude_left","order":15,"path":"sprites/Smartdude_left/Smartdude_left.yy",},
     {"name":"Smartdude_right","order":16,"path":"sprites/Smartdude_right/Smartdude_right.yy",},
     {"name":"Smartdude_up","order":17,"path":"sprites/Smartdude_up/Smartdude_up.yy",},
+    {"name":"Smartdude","order":19,"path":"sprites/Smartdude/Smartdude.yy",},
     {"name":"spike","order":5,"path":"sprites/spike/spike.yy",},
     {"name":"Stompdude","order":14,"path":"sprites/Stompdude/Stompdude.yy",},
     {"name":"YELLOWBRICK","order":7,"path":"sprites/YELLOWBRICK/YELLOWBRICK.yy",},
