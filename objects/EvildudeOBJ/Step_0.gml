@@ -1,4 +1,3 @@
-x = x+xspd
 ground = [grassfloorOBJ, yellowfloorOBJ]
 
 if MayroOBJ.x < x dir = 0
@@ -30,8 +29,6 @@ else if xspd < -maxspd
 {
 	xspd = -maxspd
 }
-
-y = y+yspd
 
 if !place_meeting(x,y+1,ground)
 {
@@ -70,12 +67,23 @@ else if place_meeting(x,y+1,ground)
 
  if place_meeting(x, y, spikeOBJ) instance_destroy()
 
-if place_meeting(x+xspd,y,ground)
+if place_meeting(x, y+yspd, ground)
 {
-	xspd = 0;
+    while !place_meeting(x, y+sign(yspd), ground)
+	{
+        y += sign(yspd)
+    }
+    yspd = 0
 }
 
-if place_meeting(x,y+yspd,ground)
+if place_meeting(x+xspd, y, ground) 
 {
-	yspd = 0;
+    while !place_meeting(x+sign(xspd), y, ground)
+	{
+        x += sign(xspd)
+    }
+    xspd = 0
 }
+
+x = x+xspd
+y = y+yspd
