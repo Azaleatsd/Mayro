@@ -3,7 +3,7 @@ right_key = keyboard_check(ord("D"))
 jump_key = keyboard_check(vk_space)
 
 ground = [grassfloorOBJ, yellowfloorOBJ]
-enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ]
+enemy = [EvildudeOBJ, FlyingdudeOBJ, FDFloaterOBJ, StompdudeOBJ]
 hashp = [StompdudeOBJ]
 stompable = [InvincidudeOBJ]
 
@@ -88,6 +88,11 @@ if !jump_key && frac(y) != 0 && yspd != 0
 	yspd += grv 
 }
 
+if jump_key && beingpushed
+{
+	yspd += grv	
+}
+
 if prev_y < y && !jump_key
 {
 	//hello!!! so an observation ive noticed is that when falling holding and not holding space makes you fall faster and slower respectively, i personally like this as it gives the player more control
@@ -99,6 +104,7 @@ if prev_y < y && !jump_key
 	
 	//also if you found this from the output log the  debug message is at line 8
 	//thank u cutie!! mmmmwa <3
+	//yw faggot!
 }
 
 else if frac(y) = 0 && place_meeting(x,y+0.1,ground) 

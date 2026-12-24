@@ -8,7 +8,7 @@ jumpheight = 14
 hasjumped = false
 
 activerangex = 5 //how far in X she'll detect (sides of the rectangle are this *2 * 32)
-activerangey = 2 //how far in X she'll detect (sides of the rectangle are this *2 * 32)
+activerangey = 1 //how far in Y she'll detect (sides of the rectangle are this *2 * 32)
 
 isinair = false
 stoppedinair = false

@@ -7,7 +7,7 @@ if x < MayroOBJ.x dir = 1
 if place_meeting(x,y+1,ground) isinair = false
 else isinair = true
 
-var checktangle = collision_rectangle((x-(activerangex * 32)), (y-(activerangey * 32)), (x+(activerangex * 32)), (y+(activerangey * 32)), MayroOBJ, false, true)
+var checktangle = collision_rectangle((x-(activerangex * 32)), (y-(activerangey) * 32 + 32), (x+(activerangex * 32)), (y+(activerangey) * 32 + 32), MayroOBJ, false, true)
 
 if isinair == true and prepared == false
 {
@@ -90,12 +90,14 @@ if checktangle != noone and stomped == true and stompcooldown == false
 	MayroOBJ.beingpushed = true
 	if dir = 0
 	{
+		MayroOBJ.yspd = 0
 		MayroOBJ.xspd -= stomppowerx
 		MayroOBJ.yspd -= stomppowery
 	}
 	
 	if dir = 1
 	{
+		MayroOBJ.yspd = 0
 		MayroOBJ.xspd += stomppowerx
 		MayroOBJ.yspd -= stomppowery
 	}
