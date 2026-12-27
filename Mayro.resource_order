@@ -42,6 +42,7 @@
     {"name":"Room012","order":1,"path":"rooms/Room012/Room012.yy",},
     {"name":"Room013","order":2,"path":"rooms/Room013/Room013.yy",},
     {"name":"Room014","order":5,"path":"rooms/Room014/Room014.yy",},
+    {"name":"Room015","order":6,"path":"rooms/Room015/Room015.yy",},
     {"name":"Camodude","order":12,"path":"sprites/Camodude/Camodude.yy",},
     {"name":"EnemyGen","order":10,"path":"sprites/EnemyGen/EnemyGen.yy",},
     {"name":"Enemykill","order":11,"path":"sprites/Enemykill/Enemykill.yy",},
